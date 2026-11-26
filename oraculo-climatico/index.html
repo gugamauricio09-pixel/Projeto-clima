@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oráculo Climático</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fonte Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>🔮 Oráculo Climático</h1>
+            <p>Consulte a temperatura e o clima de qualquer cidade do Brasil</p>
+        </header>
+
+        <form id="form-busca" class="search-box">
+            <input 
+                type="text" 
+                id="input-cidade" 
+                placeholder="Ex: Curitiba, PR ou Manaus" 
+                autocomplete="off"
+                required
+            >
+            <button type="submit">Consultar</button>
+        </form>
+
+        <!-- Mensagem de carregamento ou erro -->
+        <div id="status-msg" class="status hidden"></div>
+
+        <!-- Cartão de resultado -->
+        <section id="resultado" class="weather-card hidden">
+            <div class="local-info">
+                <h2 id="nome-cidade">--</h2>
+                <span id="estado-pais">--</span>
+            </div>
+
+            <div class="temp-principal">
+                <span id="icone-clima" class="weather-icon">☀️</span>
+                <div class="graus">
+                    <span id="temperatura">--</span><small>°C</small>
+                </div>
+            </div>
+
+            <p id="descricao-clima" class="condicao">--</p>
+            <p id="visao-geral" class="overview">--</p>
+
+            <div class="detalhes">
+                <div class="detalhe-item">
+                    <span>Sensação</span>
+                    <strong id="sensacao">--°C</strong>
+                </div>
+                <div class="detalhe-item">
+                    <span>Umidade</span>
+                    <strong id="umidade">--%</strong>
+                </div>
+                <div class="detalhe-item">
+                    <span>Vento</span>
+                    <strong id="vento">-- km/h</strong>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
